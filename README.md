@@ -4,13 +4,7 @@
 
 ### Modern Developer Portfolio with Terminal-Inspired Design
 
-<a href="https://serozr.me/cyber-portfolio" target="_blank">
-  <img src="https://img.shields.io/badge/🌐_Click_to_Check_Live-00CC00?style=for-the-badge&logoColor=black" alt="Live Demo" height="35">
-</a>
-
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/serozr/cyber-portfolio?style=social)](https://github.com/serozr/cyber-portfolio/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/serozr/cyber-portfolio?style=social)](https://github.com/serozr/cyber-portfolio/network/members)
 
 <img alt="Portfolio Preview" src="src\assets\images\mockup.png" width="800px" />
 
@@ -54,12 +48,6 @@
 ## 🚀 Quick Start
 
 ```bash
-# Clone repository
-git clone https://github.com/serozr/cyber-portfolio.git
-cd cyber-portfolio
-
-# Option 1: Open directly
-start index.html
 
 # Option 2: Use local server (recommended)
 python -m http.server 8000
@@ -159,8 +147,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**serozr** • [GitHub](https://github.com/serozr) • [Twitter](https://twitter.com/serodxr) • [Portfolio](https://www.serozr.me/)
-
+@noeky
 ## 💬 Support
 
 Give it a ⭐️ if you like this project! For issues or questions, open an issue on GitHub.
@@ -169,6 +156,6 @@ Give it a ⭐️ if you like this project! For issues or questions, open an issu
 
 <div align="center">
 
-**Made with ❤️ by [serozr](https://github.com/serozr)**
+**Made with ❤️ by [noeky]**
 
 </div>
