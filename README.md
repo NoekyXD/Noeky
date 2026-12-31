@@ -6,8 +6,6 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-<img alt="Portfolio Preview" src="src\assets\images\mockup.png" width="800px" />
-
 </div>
 
 ---
